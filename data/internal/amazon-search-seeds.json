@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T10:15:35.507Z",
+  "generatedAt": "2026-12-02T17:03:50.194Z",
   "recentClosedDays": 14,
   "seeds": [
     {
@@ -24,30 +24,6 @@
       ],
       "sourceIds": [
         "cardlabo"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:b01b4f393fa4f852",
-      "query": "MEGA 30th CELEBRATION カードセット 9種",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18595457"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:7ea2b8c22e0f9135",
-      "query": "MEGA 30th CELEBRATION カードセット 9種 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18595457"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
       ],
       "priority": 100
     },
@@ -292,78 +268,6 @@
       "priority": 100
     },
     {
-      "id": "seed:0f2e16d1a960d5a8",
-      "query": "MEGA スターターセットex 3種(イーブイex + ゾロア&ゾロアークex + ニャオハ&マスカーニャex)",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18596838"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:1e4065e1da5ee530",
-      "query": "MEGA スターターセットex 3種(イーブイex + ゾロア&ゾロアークex + ニャオハ&マスカーニャex) 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18596838"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:395bc654d73610ef",
-      "query": "MEGA スターターセットex イーブイex",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18537143"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:028f60d22397e029",
-      "query": "MEGA スターターセットex イーブイex 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18537143"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:d153ef87ff212689",
-      "query": "MEGA スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18664602"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:1f2b47a21580826f",
-      "query": "MEGA スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18664602"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
       "id": "seed:d56562b443c7245e",
       "query": "MEGA ハイクラスパック MEGAドリームex BOX",
       "kind": "case-derived",
@@ -388,18 +292,6 @@
       "priority": 100
     },
     {
-      "id": "seed:b9606a2858cc943a",
-      "query": "MEGA 拡張パック 30th CELEBRATION",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18595282"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
       "id": "seed:d1b63a4c22be3a6e",
       "query": "MEGA 拡張パック 30th CELEBRATION BOX",
       "kind": "case-derived",
@@ -420,18 +312,6 @@
       ],
       "sourceIds": [
         "official-amazon-jp"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:08ea80f24727eefc",
-      "query": "MEGA 拡張パック 30th CELEBRATION 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18595282"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
       ],
       "priority": 100
     },
@@ -508,18 +388,6 @@
       "priority": 100
     },
     {
-      "id": "seed:abcb7d18f455773f",
-      "query": "MEGA 拡張パック ストームエメラルダ",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18537078"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
       "id": "seed:c77d7999a3727582",
       "query": "MEGA 拡張パック ストームエメラルダ BOX",
       "kind": "case-derived",
@@ -540,18 +408,6 @@
       ],
       "sourceIds": [
         "official-amazon-jp"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:d5cf965f1e15fe9c",
-      "query": "MEGA 拡張パック ストームエメラルダ 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18537078"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
       ],
       "priority": 100
     },
@@ -580,18 +436,6 @@
       "priority": 100
     },
     {
-      "id": "seed:f211918916911575",
-      "query": "MEGA 拡張パック ハドウシーカー",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18664603"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
       "id": "seed:407542ee9e6e417e",
       "query": "MEGA 拡張パック ハドウシーカー BOX",
       "kind": "case-derived",
@@ -612,18 +456,6 @@
       ],
       "sourceIds": [
         "official-amazon-jp"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:5b306bb6277e7843",
-      "query": "MEGA 拡張パック ハドウシーカー 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18664603"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
       ],
       "priority": 100
     },
@@ -652,18 +484,6 @@
       "priority": 100
     },
     {
-      "id": "seed:28fd0c1a62bc6a21",
-      "query": "MEGA 拡張パック メガシンフォニア",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18182238"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
       "id": "seed:97fdf1cb3c770dcd",
       "query": "MEGA 拡張パック メガシンフォニア BOX",
       "kind": "case-derived",
@@ -688,30 +508,6 @@
       "priority": 100
     },
     {
-      "id": "seed:63c0d52963833f9e",
-      "query": "MEGA 拡張パック メガシンフォニア 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18182238"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:94de930454486b7d",
-      "query": "MEGA 拡張パック メガブレイブ",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18182237"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
       "id": "seed:cfca29ea9ac6ef23",
       "query": "MEGA 拡張パック メガブレイブ BOX",
       "kind": "case-derived",
@@ -732,66 +528,6 @@
       ],
       "sourceIds": [
         "official-amazon-jp"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:68fcddbfd82f5525",
-      "query": "MEGA 拡張パック メガブレイブ 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18182237"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:fd814684c1b40c72",
-      "query": "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18771764"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:96bcd6853be55035",
-      "query": "ONE PIECEカードゲーム エクストラブースター ONE PIECE Heroines Edition vol.2 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18771764"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:360e4a2d8064dacb",
-      "query": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18669675"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
-      ],
-      "priority": 100
-    },
-    {
-      "id": "seed:709d580087d42cc0",
-      "query": "ONE PIECEカードゲーム ブースターパック 世界最強の戦士 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "rakutenbooks:18669675"
-      ],
-      "sourceIds": [
-        "rakutenbooks"
       ],
       "priority": 100
     },
