@@ -7984,11 +7984,12 @@
         }
       ],
       "lastAttempt": {
-        "checkedAt": "2026-12-01T11:43:19.109Z",
-        "status": "FAILED",
-        "message": "日程表画像を一意に特定できません",
+        "checkedAt": "2026-12-02T18:09:45.694Z",
+        "status": "REDIRECT_BLOCKED",
+        "message": "別ホストへの転送で取得停止。募集状況は未確認",
         "stage": "FETCH",
-        "runUrl": "https://github.com/yasuyasu55/pokemon-radar-mobile/actions/runs/46639120881"
+        "redirectHost": "wr.pokemoncenter-online.com",
+        "runUrl": "https://github.com/yasuyasu55/pokemon-radar-mobile/actions/runs/46935978655"
       }
     },
     "rakutenbooks": {
