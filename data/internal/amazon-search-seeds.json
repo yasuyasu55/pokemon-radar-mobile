@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T02:49:31.081Z",
+  "generatedAt": "2026-12-07T02:54:44.861Z",
   "recentClosedDays": 14,
   "seeds": [
     {
@@ -529,26 +529,6 @@
       "sourceIds": [
         "official-amazon-jp"
       ],
-      "priority": 100
-    },
-    {
-      "id": "seed:d10b31e2b39ac6f9",
-      "query": "拡張パック ハドウシーカー",
-      "kind": "case-derived",
-      "caseIds": [
-        "otakarasouko:109459977"
-      ],
-      "sourceIds": [],
-      "priority": 100
-    },
-    {
-      "id": "seed:28c5b3de382346f3",
-      "query": "拡張パック ハドウシーカー 招待",
-      "kind": "case-derived",
-      "caseIds": [
-        "otakarasouko:109459977"
-      ],
-      "sourceIds": [],
       "priority": 100
     },
     {
