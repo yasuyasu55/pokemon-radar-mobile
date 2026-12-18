@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "appVersion": "0.1.12",
   "sourceId": "otakarasouko-group",
-  "evidenceRunId": "44975280380",
-  "fetchedAt": "2026-11-22T02:16:39.566Z",
+  "evidenceRunId": "50201587052",
+  "fetchedAt": "2026-12-18T01:31:35.493Z",
   "updateMode": "毎日7:17ごろ（日本時間）に自動更新・検証失敗時は前回データを保持",
   "liveRunsVerified": 2,
   "fetchEvidence": [
     {
-      "startedAt": "2026-11-22T02:16:06.205Z",
-      "finishedAt": "2026-11-22T02:16:12.870Z",
+      "startedAt": "2026-12-18T01:31:01.135Z",
+      "finishedAt": "2026-12-18T01:31:08.411Z",
       "requests": [
         {
           "stage": "robots",
@@ -25,24 +25,24 @@
           "url": "https://www.otakarasouko.com/new_information/",
           "finalUrl": "https://www.otakarasouko.com/new_information/",
           "status": 200,
-          "bytes": 79535,
-          "sha256": "b8db046a953ca59417c53f95b6b7473a616696c66acec37abfc69885d1fca43c",
+          "bytes": 78482,
+          "sha256": "5131f6b62a6236dde2b1070b1272c41dc326f2cd9b96a082b2a0d9ae90e3138c",
           "contentType": "text/html; charset=UTF-8"
         },
         {
           "stage": "detail",
-          "url": "https://www.otakarasouko.com/information/109459977/",
-          "finalUrl": "https://www.otakarasouko.com/information/109459977/",
+          "url": "https://www.otakarasouko.com/information/114300327/",
+          "finalUrl": "https://www.otakarasouko.com/information/114300327/",
           "status": 200,
-          "bytes": 96976,
-          "sha256": "320d60f55e1da4a84c0092879887dd608bbe832e606b87989262e265619f33a5",
+          "bytes": 96997,
+          "sha256": "9f6b3aa731fd2c40625441baebb5ece26f65971927f418098bd520f9f0c9a76f",
           "contentType": "text/html; charset=UTF-8"
         }
       ]
     },
     {
-      "startedAt": "2026-11-22T02:16:32.946Z",
-      "finishedAt": "2026-11-22T02:16:39.566Z",
+      "startedAt": "2026-12-18T01:31:28.497Z",
+      "finishedAt": "2026-12-18T01:31:35.493Z",
       "requests": [
         {
           "stage": "robots",
@@ -58,23 +58,381 @@
           "url": "https://www.otakarasouko.com/new_information/",
           "finalUrl": "https://www.otakarasouko.com/new_information/",
           "status": 200,
-          "bytes": 79535,
-          "sha256": "b8db046a953ca59417c53f95b6b7473a616696c66acec37abfc69885d1fca43c",
+          "bytes": 78482,
+          "sha256": "5131f6b62a6236dde2b1070b1272c41dc326f2cd9b96a082b2a0d9ae90e3138c",
           "contentType": "text/html; charset=UTF-8"
         },
         {
           "stage": "detail",
-          "url": "https://www.otakarasouko.com/information/109459977/",
-          "finalUrl": "https://www.otakarasouko.com/information/109459977/",
+          "url": "https://www.otakarasouko.com/information/114300327/",
+          "finalUrl": "https://www.otakarasouko.com/information/114300327/",
           "status": 200,
-          "bytes": 96976,
-          "sha256": "320d60f55e1da4a84c0092879887dd608bbe832e606b87989262e265619f33a5",
+          "bytes": 96997,
+          "sha256": "9f6b3aa731fd2c40625441baebb5ece26f65971927f418098bd520f9f0c9a76f",
           "contentType": "text/html; charset=UTF-8"
         }
       ]
     }
   ],
   "cases": [
+    {
+      "id": "otakarasouko:114300327",
+      "title": "【アプリ会員様限定】再販/ポケモンカードゲーム 拡張パック「30th CELEBRATION」抽選販売に関して",
+      "sourceName": "お宝創庫グループ",
+      "sourceUrl": "https://www.otakarasouko.com/information/114300327/",
+      "fetchedAt": "2026-12-18T01:31:34.314Z",
+      "publishedDate": "2026-12-17",
+      "entryPeriod": {
+        "start": {
+          "raw": "2026年12月17日(木) ひる12時",
+          "iso": "2026-12-17T12:00:00+09:00",
+          "date": "2026-12-17",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "木",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": {
+          "raw": "2026年12月20日(日) 23時45分",
+          "iso": "2026-12-20T23:45:00+09:00",
+          "date": "2026-12-20",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "日",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "deadlineOnly": false,
+        "single": false,
+        "approximate": false
+      },
+      "resultAnnouncement": {
+        "start": {
+          "raw": "2026年12月23日(水)",
+          "iso": null,
+          "date": "2026-12-23",
+          "timeUnconfirmed": true,
+          "inferredYear": false,
+          "weekday": "水",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": null,
+        "deadlineOnly": false,
+        "single": true,
+        "approximate": true
+      },
+      "purchasePeriod": {
+        "start": {
+          "raw": "2026年12月26日(土)",
+          "iso": null,
+          "date": "2026-12-26",
+          "timeUnconfirmed": true,
+          "inferredYear": false,
+          "weekday": "土",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": {
+          "raw": "2026年12月27日(日)",
+          "iso": null,
+          "date": "2026-12-27",
+          "timeUnconfirmed": true,
+          "inferredYear": false,
+          "weekday": "日",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "deadlineOnly": false,
+        "single": false,
+        "approximate": false,
+        "timeQualifier": "受取店舗の営業時間内"
+      },
+      "applicationMethod": "公式アプリ",
+      "webApplicationUrl": null,
+      "webApplicationLabel": "なし(アプリ内応募)",
+      "receivingMethod": "STORE_ONLY",
+      "receivingLabel": "店頭受取のみ(郵送・配送なし)",
+      "stores": [
+        {
+          "brand": "お宝創庫",
+          "name": "東海富木島店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "共和店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "鳴海店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "豊田店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "中川店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "西尾店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "守山小幡店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "知立店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "名古屋みなと店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "中村店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "刈谷店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "お宝創庫",
+          "name": "安城店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "上新庄店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "長居店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "茨木店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "小路店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "蒲生店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "深草店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "三宮店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "西宮店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "正木店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "おじゃま館",
+          "name": "イオンモール東員店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "メディオ!",
+          "name": "西市店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "メディオ!",
+          "name": "倉敷沖新店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "メディオ!",
+          "name": "十日市店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "ららぽーと安城店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "大須店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "半田店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "日本橋オタロード店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "なんば店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "三宮店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "堀田店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "安城店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "大阪日本橋本店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "イオンタウン刈谷店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "イオンタウン四日市泊店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "名駅店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "西尾シャオ店",
+          "address": null,
+          "prefecture": null
+        },
+        {
+          "brand": "プレイズ",
+          "name": "京都駅前店",
+          "address": null,
+          "prefecture": null
+        }
+      ],
+      "storeSelectionNote": "2 抽選応募時に選択いただいた店舗へ、当選者購入期間内にご来店ください。",
+      "conditions": [
+        "ご本人確認を行う都合、情報に不備がございますと抽選から漏れてしまう場合がございます",
+        "「お名前」「住所」「電話番号」「生年月日」が正しく入力されていることをアプリのマイページからご確認ください",
+        "再版/アプリ会員様限定!!",
+        "■ SMS認証(電話番号認証)をお済ませのお宝創庫グループ アプリ会員様",
+        "※アプリ内の会員証の左上に表記があります。認証がお済みでない場合、抽選の対象外となります。応募前までにお済ませください。",
+        "2026/6/1 以前のアプリ会員様はパスワード再設定をお済ませください!",
+        "■ 2025年12月16日〜2026年12月16日の期間中、お宝創庫グループ店舗にて会員証をご提示のうえ「お買い物」または「買取」のご利用履歴があるお客様",
+        "1 当選されたアプリ会員証と、アプリに登録されている内容と同一の顔写真入りのご本人様確認書類(運転免許証・マイナンバーカードなど)をご用意ください。※有効期限内のものに限ります。"
+      ],
+      "handoverRestrictions": [
+        "・当選したご本人様のみが購入可能です。他の方への譲渡、代理購入は出来ません。",
+        "・アプリのインストールされた携帯端末を必ずご持参ください。スクリーンショット画像でのご提示はお受けできません。"
+      ],
+      "prices": [
+        {
+          "label": "1ボックス(20パック入り) 販売価格7,200円(税込)",
+          "amountYen": 7200
+        }
+      ],
+      "unknowns": [
+        "店舗の所在地・営業時間",
+        "あなたの会員資格・利用履歴",
+        "応募時に選択した受取店舗",
+        "1人あたりの応募上限"
+      ],
+      "evidence": {
+        "entry": "【抽選受付期間】\n2026年12月17日(木) ひる12時 ~ 2026年12月20日(日) 23時45分",
+        "result": "【当選通知】\n当選された方には、2026年12月23日(水)頃に",
+        "purchase": "【当選者購入期間】\n2026年12月26日(土) ~ 2026年12月27日(日)\n受取店舗の営業時間内",
+        "receiving": [
+          "下記の抽選受付対象店舗でのみ、ご応募/受取(ご購入)が可能です。",
+          "・いかなる場合においても郵送対応等は受付致しかねます。指定店舗にて直接ご購入ください。"
+        ]
+      },
+      "verification": "独立2回の実取得・必須項目の抽出を照合済み"
+    },
     {
       "id": "otakarasouko:109459977",
       "title": "【アプリ会員様限定】ポケモンカードゲーム「拡張パック ハドウシーカー」抽選販売に関して",
@@ -424,7 +782,8 @@
           "・いかなる場合においても郵送対応等は受付致しかねます。指定店舗にて直接ご購入ください。"
         ]
       },
-      "verification": "独立2回の実取得・必須項目の抽出を照合済み"
+      "verification": "独立2回の実取得・必須項目の抽出を照合済み",
+      "retainedFromPrevious": true
     },
     {
       "id": "otakarasouko:107350222",
@@ -6718,7 +7077,8 @@
         "result": "当選発表 2026年11月20日(金) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​(マイナ運転免許証は不可)​",
         "purchase": "商品受取り日程 2026年11月27日(金)~2026年12月6日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、それぞれ1日程までのお申込みとなります。 お申込み 応募受付期間 2026年11月6日(金)10:00~2026年11月8日(日)23:59 申込みはこちら 当選発表 2026年11月20日(金) 18時以降順次"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "shibuya-tsutaya:2715",
@@ -6865,7 +7225,8 @@
         "result": "当選発表 2026年10月9日(金) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​(マイナ運転免許証は不可)​",
         "purchase": "商品受取り日程 2026年10月16日(金)~2026年10月25日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、それぞれ1日程までのお申込みとなります。 お申込み 応募受付期間 2026年9月25日(金) 10:00 ~ 2026年9月27日(日) 23:59 申込みはこちら 当選発表 2026年10月9日(金) 18時以降順次"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "shibuya-tsutaya:2596",
@@ -7012,7 +7373,8 @@
         "result": "当選発表 2026年9月8日(火) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​(マイナ運転免許証は不可)​",
         "purchase": "商品受取り日程 2026年9月16日(水)~2026年9月23日(水) ※お受け取り時間は、10時~22時30分 ※おひとり様、それぞれ1日程までのお申込みとなります。 お申込み 応募受付期間 2026年8月28日(金)10:00~2026年8月30日(日)23:59 申込みはこちら 当選発表 2026年9月8日(火) 18時以降順次"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "shibuya-tsutaya:2356",
@@ -7159,7 +7521,8 @@
         "result": "当選発表 2026年7月24日(金) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​(マイナ運転免許証は不可)​",
         "purchase": "商品受取り日程 2026年7月31日(金)~2026年8月2日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、それぞれ1日程までのお申込みとなります。 お申込み 応募受付期間 2026年7月10日(金)10:00~2026年7月12日(日)23:59 ▼お申し込みはこちら▼ 拡張パック ストームエメラルダ スターターセットex イーブイex"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "shibuya-tsutaya:2085",
@@ -7305,7 +7668,8 @@
         "result": "当選発表 2026年5月15日(金) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​",
         "purchase": "商品受取り日程 2026年5月22日(金)~2026年5月24日(日) 2026年5月29日(金)~2026年5月31日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、1日程までのお申込みとなります。 お申込み 応募受付期間 2026年5月1日(金)10:00~2026年5月3日(日)23:59 申込みはこちら 当選発表"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:18460920",
@@ -7453,7 +7817,8 @@
         ]
       },
       "verification": "楽天ブックス公式の商品詳細を通常HTTPで独立2回取得し、抽出値を照合",
-      "firstPublishedAt": "2026-12-09T06:44:52.590Z"
+      "firstPublishedAt": "2026-12-09T06:44:52.590Z",
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:5f71ed9314e62cde",
@@ -7551,7 +7916,8 @@
         "productTitle": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 10個セット"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:6bdd5960809a3b57",
@@ -7649,7 +8015,8 @@
         "productTitle": "ポケモンカードゲーム MEGA 拡張パック インフェルノX【30パック】"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:add75e344a1811aa",
@@ -7747,7 +8114,8 @@
         "productTitle": "ポケモンカードゲーム MEGA スペシャルカードセット メガエルレイドex"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:d5fb54605dab01f1",
@@ -7845,7 +8213,8 @@
         "productTitle": "ポケモンカードゲーム MEGA ハイクラスパック MEGAドリームex【10パック】"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:ffb58507c878c43a",
@@ -7943,7 +8312,8 @@
         "productTitle": "ポケモンカードゲーム MEGA 拡張パック ムニキスゼロ【30パック】"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     }
   ],
   "sources": {
@@ -9465,5 +9835,5 @@
       ]
     }
   },
-  "retainedCount": 62
+  "retainedCount": 64
 }
