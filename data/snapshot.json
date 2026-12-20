@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "appVersion": "0.1.12",
   "sourceId": "otakarasouko-group",
-  "evidenceRunId": "50424522064",
-  "fetchedAt": "2026-12-19T01:21:04.849Z",
+  "evidenceRunId": "50562379337",
+  "fetchedAt": "2026-12-20T01:00:43.082Z",
   "updateMode": "毎日7:17ごろ（日本時間）に自動更新・検証失敗時は前回データを保持",
   "liveRunsVerified": 2,
   "fetchEvidence": [
     {
-      "startedAt": "2026-12-19T01:20:30.937Z",
-      "finishedAt": "2026-12-19T01:20:37.922Z",
+      "startedAt": "2026-12-20T01:00:08.965Z",
+      "finishedAt": "2026-12-20T01:00:16.170Z",
       "requests": [
         {
           "stage": "robots",
@@ -25,8 +25,8 @@
           "url": "https://www.otakarasouko.com/new_information/",
           "finalUrl": "https://www.otakarasouko.com/new_information/",
           "status": 200,
-          "bytes": 78482,
-          "sha256": "5131f6b62a6236dde2b1070b1272c41dc326f2cd9b96a082b2a0d9ae90e3138c",
+          "bytes": 78556,
+          "sha256": "c7f0d6d2d1d48e21b5c29f6926fcf3f427177be2c505f91404621b5015043d74",
           "contentType": "text/html; charset=UTF-8"
         },
         {
@@ -34,15 +34,15 @@
           "url": "https://www.otakarasouko.com/information/114300327/",
           "finalUrl": "https://www.otakarasouko.com/information/114300327/",
           "status": 200,
-          "bytes": 96997,
-          "sha256": "9f6b3aa731fd2c40625441baebb5ece26f65971927f418098bd520f9f0c9a76f",
+          "bytes": 97027,
+          "sha256": "7ae9a1fa036a83a16ba8047d2ac5d613779ded8ee53a6773686033752682692d",
           "contentType": "text/html; charset=UTF-8"
         }
       ]
     },
     {
-      "startedAt": "2026-12-19T01:20:58.019Z",
-      "finishedAt": "2026-12-19T01:21:04.849Z",
+      "startedAt": "2026-12-20T01:00:36.260Z",
+      "finishedAt": "2026-12-20T01:00:43.082Z",
       "requests": [
         {
           "stage": "robots",
@@ -58,8 +58,8 @@
           "url": "https://www.otakarasouko.com/new_information/",
           "finalUrl": "https://www.otakarasouko.com/new_information/",
           "status": 200,
-          "bytes": 78482,
-          "sha256": "5131f6b62a6236dde2b1070b1272c41dc326f2cd9b96a082b2a0d9ae90e3138c",
+          "bytes": 78556,
+          "sha256": "c7f0d6d2d1d48e21b5c29f6926fcf3f427177be2c505f91404621b5015043d74",
           "contentType": "text/html; charset=UTF-8"
         },
         {
@@ -67,8 +67,8 @@
           "url": "https://www.otakarasouko.com/information/114300327/",
           "finalUrl": "https://www.otakarasouko.com/information/114300327/",
           "status": 200,
-          "bytes": 96997,
-          "sha256": "9f6b3aa731fd2c40625441baebb5ece26f65971927f418098bd520f9f0c9a76f",
+          "bytes": 97027,
+          "sha256": "7ae9a1fa036a83a16ba8047d2ac5d613779ded8ee53a6773686033752682692d",
           "contentType": "text/html; charset=UTF-8"
         }
       ]
@@ -80,7 +80,7 @@
       "title": "【アプリ会員様限定】再販/ポケモンカードゲーム 拡張パック「30th CELEBRATION」抽選販売に関して",
       "sourceName": "お宝創庫グループ",
       "sourceUrl": "https://www.otakarasouko.com/information/114300327/",
-      "fetchedAt": "2026-12-19T01:21:03.668Z",
+      "fetchedAt": "2026-12-20T01:00:41.934Z",
       "publishedDate": "2026-12-17",
       "entryPeriod": {
         "start": {
@@ -7076,7 +7076,8 @@
         "result": "当選発表 2026年11月20日(金) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​(マイナ運転免許証は不可)​",
         "purchase": "商品受取り日程 2026年11月27日(金)~2026年12月6日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、それぞれ1日程までのお申込みとなります。 お申込み 応募受付期間 2026年11月6日(金)10:00~2026年11月8日(日)23:59 申込みはこちら 当選発表 2026年11月20日(金) 18時以降順次"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "shibuya-tsutaya:2715",
@@ -7222,7 +7223,8 @@
         "result": "当選発表 2026年10月9日(金) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​(マイナ運転免許証は不可)​",
         "purchase": "商品受取り日程 2026年10月16日(金)~2026年10月25日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、それぞれ1日程までのお申込みとなります。 お申込み 応募受付期間 2026年9月25日(金) 10:00 ~ 2026年9月27日(日) 23:59 申込みはこちら 当選発表 2026年10月9日(金) 18時以降順次"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "shibuya-tsutaya:2596",
@@ -7369,7 +7371,8 @@
         "result": "当選発表 2026年9月8日(火) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​(マイナ運転免許証は不可)​",
         "purchase": "商品受取り日程 2026年9月16日(水)~2026年9月23日(水) ※お受け取り時間は、10時~22時30分 ※おひとり様、それぞれ1日程までのお申込みとなります。 お申込み 応募受付期間 2026年8月28日(金)10:00~2026年8月30日(日)23:59 申込みはこちら 当選発表 2026年9月8日(火) 18時以降順次"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "shibuya-tsutaya:2356",
@@ -7516,7 +7519,8 @@
         "result": "当選発表 2026年7月24日(金) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​(マイナ運転免許証は不可)​",
         "purchase": "商品受取り日程 2026年7月31日(金)~2026年8月2日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、それぞれ1日程までのお申込みとなります。 お申込み 応募受付期間 2026年7月10日(金)10:00~2026年7月12日(日)23:59 ▼お申し込みはこちら▼ 拡張パック ストームエメラルダ スターターセットex イーブイex"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "shibuya-tsutaya:2085",
@@ -7661,7 +7665,8 @@
         "result": "当選発表 2026年5月15日(金) 18時以降順次 ご本人様確認について お申込みいただき当選されたご本人様以外の販売はいたしかねます。 また、商品受け取りの際、全てのお客様に店頭にてご登録いただいた顔写真付きのご本人確認書類をご提示いただきます。 ご本人様確認は、お申し込み時に入力いただいている情報とご本人様確認書類に基づき確認いたします。 一致しない場合ならびに不備があった場合は購入をお断りさせていただきます。 【ご本人様確認書類として認められるもの】​ (1)パスポート+ 住所確認書類 (2)運転免許証​",
         "purchase": "商品受取り日程 2026年5月22日(金)~2026年5月24日(日) 2026年5月29日(金)~2026年5月31日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、1日程までのお申込みとなります。 お申込み 応募受付期間 2026年5月1日(金)10:00~2026年5月3日(日)23:59 申込みはこちら 当選発表"
       },
-      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+      "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合",
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:18460920",
@@ -7809,7 +7814,8 @@
         ]
       },
       "verification": "楽天ブックス公式の商品詳細を通常HTTPで独立2回取得し、抽出値を照合",
-      "firstPublishedAt": "2026-12-09T06:44:52.590Z"
+      "firstPublishedAt": "2026-12-09T06:44:52.590Z",
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:5f71ed9314e62cde",
@@ -7907,7 +7913,8 @@
         "productTitle": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 10個セット"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:6bdd5960809a3b57",
@@ -8005,7 +8012,8 @@
         "productTitle": "ポケモンカードゲーム MEGA 拡張パック インフェルノX【30パック】"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:add75e344a1811aa",
@@ -8103,7 +8111,8 @@
         "productTitle": "ポケモンカードゲーム MEGA スペシャルカードセット メガエルレイドex"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:d5fb54605dab01f1",
@@ -8201,7 +8210,8 @@
         "productTitle": "ポケモンカードゲーム MEGA ハイクラスパック MEGAドリームex【10パック】"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     },
     {
       "id": "rakutenbooks:title:ffb58507c878c43a",
@@ -8299,7 +8309,8 @@
         "productTitle": "ポケモンカードゲーム MEGA 拡張パック ムニキスゼロ【30パック】"
       },
       "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
+      "firstPublishedAt": null,
+      "retainedFromPrevious": true
     }
   ],
   "sources": {
