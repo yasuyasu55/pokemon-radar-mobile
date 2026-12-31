@@ -7081,496 +7081,6 @@
       "retainedFromPrevious": true
     },
     {
-      "id": "rakutenbooks:title:5f71ed9314e62cde",
-      "sourceId": "rakutenbooks",
-      "title": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 10個セット",
-      "sourceName": "楽天ブックス",
-      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "fetchedAt": "2026-12-30T02:41:11.292Z",
-      "publishedDate": null,
-      "entryPeriod": {
-        "found": true,
-        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "start": {
-          "raw": "2026/1/23(金) 10:00",
-          "iso": "2026-01-23T10:00:00+09:00",
-          "date": "2026-01-23",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": {
-          "raw": "2026/1/26(月) 11:59",
-          "iso": "2026-01-26T11:59:00+09:00",
-          "date": "2026-01-26",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "月",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "deadlineOnly": false,
-        "status": "CONFIRMED",
-        "notes": []
-      },
-      "resultAnnouncement": {
-        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "start": {
-          "raw": "2026/2/6(金)",
-          "iso": null,
-          "date": "2026-02-06",
-          "timeUnconfirmed": true,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": null,
-        "deadlineOnly": false,
-        "single": true,
-        "approximate": true,
-        "status": "CONFIRMED",
-        "notes": [
-          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
-        ]
-      },
-      "purchasePeriod": null,
-      "shippingPeriod": {
-        "raw": "当選者のみにご案内いたします。",
-        "start": null,
-        "end": null,
-        "approximate": false,
-        "status": "UNCONFIRMED",
-        "notes": [
-          "当選者への案内のみ。発送日を推測しない"
-        ]
-      },
-      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
-      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
-      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
-      "receivingMethod": "DELIVERY",
-      "receivingLabel": "配送",
-      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
-      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
-      "stores": [],
-      "prices": [],
-      "conditions": [
-        "楽天会員登録(無料)"
-      ],
-      "handoverRestrictions": [],
-      "unknowns": [
-        "あなたの楽天会員としての応募資格・応募状況",
-        "当選メールの正確な送信時刻",
-        "商品発送の具体的な日付"
-      ],
-      "evidence": {
-        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "shipping": "当選者のみにご案内いたします。",
-        "productTitle": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 10個セット"
-      },
-      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
-    },
-    {
-      "id": "rakutenbooks:title:6bdd5960809a3b57",
-      "sourceId": "rakutenbooks",
-      "title": "ポケモンカードゲーム MEGA 拡張パック インフェルノX【30パック】",
-      "sourceName": "楽天ブックス",
-      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "fetchedAt": "2026-12-30T02:41:11.292Z",
-      "publishedDate": null,
-      "entryPeriod": {
-        "found": true,
-        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "start": {
-          "raw": "2026/1/23(金) 10:00",
-          "iso": "2026-01-23T10:00:00+09:00",
-          "date": "2026-01-23",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": {
-          "raw": "2026/1/26(月) 11:59",
-          "iso": "2026-01-26T11:59:00+09:00",
-          "date": "2026-01-26",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "月",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "deadlineOnly": false,
-        "status": "CONFIRMED",
-        "notes": []
-      },
-      "resultAnnouncement": {
-        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "start": {
-          "raw": "2026/2/6(金)",
-          "iso": null,
-          "date": "2026-02-06",
-          "timeUnconfirmed": true,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": null,
-        "deadlineOnly": false,
-        "single": true,
-        "approximate": true,
-        "status": "CONFIRMED",
-        "notes": [
-          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
-        ]
-      },
-      "purchasePeriod": null,
-      "shippingPeriod": {
-        "raw": "当選者のみにご案内いたします。",
-        "start": null,
-        "end": null,
-        "approximate": false,
-        "status": "UNCONFIRMED",
-        "notes": [
-          "当選者への案内のみ。発送日を推測しない"
-        ]
-      },
-      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
-      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
-      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
-      "receivingMethod": "DELIVERY",
-      "receivingLabel": "配送",
-      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
-      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
-      "stores": [],
-      "prices": [],
-      "conditions": [
-        "楽天会員登録(無料)"
-      ],
-      "handoverRestrictions": [],
-      "unknowns": [
-        "あなたの楽天会員としての応募資格・応募状況",
-        "当選メールの正確な送信時刻",
-        "商品発送の具体的な日付"
-      ],
-      "evidence": {
-        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "shipping": "当選者のみにご案内いたします。",
-        "productTitle": "ポケモンカードゲーム MEGA 拡張パック インフェルノX【30パック】"
-      },
-      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
-    },
-    {
-      "id": "rakutenbooks:title:add75e344a1811aa",
-      "sourceId": "rakutenbooks",
-      "title": "ポケモンカードゲーム MEGA スペシャルカードセット メガエルレイドex",
-      "sourceName": "楽天ブックス",
-      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "fetchedAt": "2026-12-30T02:41:11.292Z",
-      "publishedDate": null,
-      "entryPeriod": {
-        "found": true,
-        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "start": {
-          "raw": "2026/1/23(金) 10:00",
-          "iso": "2026-01-23T10:00:00+09:00",
-          "date": "2026-01-23",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": {
-          "raw": "2026/1/26(月) 11:59",
-          "iso": "2026-01-26T11:59:00+09:00",
-          "date": "2026-01-26",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "月",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "deadlineOnly": false,
-        "status": "CONFIRMED",
-        "notes": []
-      },
-      "resultAnnouncement": {
-        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "start": {
-          "raw": "2026/2/6(金)",
-          "iso": null,
-          "date": "2026-02-06",
-          "timeUnconfirmed": true,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": null,
-        "deadlineOnly": false,
-        "single": true,
-        "approximate": true,
-        "status": "CONFIRMED",
-        "notes": [
-          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
-        ]
-      },
-      "purchasePeriod": null,
-      "shippingPeriod": {
-        "raw": "当選者のみにご案内いたします。",
-        "start": null,
-        "end": null,
-        "approximate": false,
-        "status": "UNCONFIRMED",
-        "notes": [
-          "当選者への案内のみ。発送日を推測しない"
-        ]
-      },
-      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
-      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
-      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
-      "receivingMethod": "DELIVERY",
-      "receivingLabel": "配送",
-      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
-      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
-      "stores": [],
-      "prices": [],
-      "conditions": [
-        "楽天会員登録(無料)"
-      ],
-      "handoverRestrictions": [],
-      "unknowns": [
-        "あなたの楽天会員としての応募資格・応募状況",
-        "当選メールの正確な送信時刻",
-        "商品発送の具体的な日付"
-      ],
-      "evidence": {
-        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "shipping": "当選者のみにご案内いたします。",
-        "productTitle": "ポケモンカードゲーム MEGA スペシャルカードセット メガエルレイドex"
-      },
-      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
-    },
-    {
-      "id": "rakutenbooks:title:d5fb54605dab01f1",
-      "sourceId": "rakutenbooks",
-      "title": "ポケモンカードゲーム MEGA ハイクラスパック MEGAドリームex【10パック】",
-      "sourceName": "楽天ブックス",
-      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "fetchedAt": "2026-12-30T02:41:11.292Z",
-      "publishedDate": null,
-      "entryPeriod": {
-        "found": true,
-        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "start": {
-          "raw": "2026/1/23(金) 10:00",
-          "iso": "2026-01-23T10:00:00+09:00",
-          "date": "2026-01-23",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": {
-          "raw": "2026/1/26(月) 11:59",
-          "iso": "2026-01-26T11:59:00+09:00",
-          "date": "2026-01-26",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "月",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "deadlineOnly": false,
-        "status": "CONFIRMED",
-        "notes": []
-      },
-      "resultAnnouncement": {
-        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "start": {
-          "raw": "2026/2/6(金)",
-          "iso": null,
-          "date": "2026-02-06",
-          "timeUnconfirmed": true,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": null,
-        "deadlineOnly": false,
-        "single": true,
-        "approximate": true,
-        "status": "CONFIRMED",
-        "notes": [
-          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
-        ]
-      },
-      "purchasePeriod": null,
-      "shippingPeriod": {
-        "raw": "当選者のみにご案内いたします。",
-        "start": null,
-        "end": null,
-        "approximate": false,
-        "status": "UNCONFIRMED",
-        "notes": [
-          "当選者への案内のみ。発送日を推測しない"
-        ]
-      },
-      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
-      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
-      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
-      "receivingMethod": "DELIVERY",
-      "receivingLabel": "配送",
-      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
-      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
-      "stores": [],
-      "prices": [],
-      "conditions": [
-        "楽天会員登録(無料)"
-      ],
-      "handoverRestrictions": [],
-      "unknowns": [
-        "あなたの楽天会員としての応募資格・応募状況",
-        "当選メールの正確な送信時刻",
-        "商品発送の具体的な日付"
-      ],
-      "evidence": {
-        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "shipping": "当選者のみにご案内いたします。",
-        "productTitle": "ポケモンカードゲーム MEGA ハイクラスパック MEGAドリームex【10パック】"
-      },
-      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
-    },
-    {
-      "id": "rakutenbooks:title:ffb58507c878c43a",
-      "sourceId": "rakutenbooks",
-      "title": "ポケモンカードゲーム MEGA 拡張パック ムニキスゼロ【30パック】",
-      "sourceName": "楽天ブックス",
-      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "fetchedAt": "2026-12-30T02:41:11.292Z",
-      "publishedDate": null,
-      "entryPeriod": {
-        "found": true,
-        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "start": {
-          "raw": "2026/1/23(金) 10:00",
-          "iso": "2026-01-23T10:00:00+09:00",
-          "date": "2026-01-23",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": {
-          "raw": "2026/1/26(月) 11:59",
-          "iso": "2026-01-26T11:59:00+09:00",
-          "date": "2026-01-26",
-          "timeUnconfirmed": false,
-          "inferredYear": false,
-          "weekday": "月",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "deadlineOnly": false,
-        "status": "CONFIRMED",
-        "notes": []
-      },
-      "resultAnnouncement": {
-        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "start": {
-          "raw": "2026/2/6(金)",
-          "iso": null,
-          "date": "2026-02-06",
-          "timeUnconfirmed": true,
-          "inferredYear": false,
-          "weekday": "金",
-          "weekdayMatches": true,
-          "notes": [],
-          "reason": null
-        },
-        "end": null,
-        "deadlineOnly": false,
-        "single": true,
-        "approximate": true,
-        "status": "CONFIRMED",
-        "notes": [
-          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
-        ]
-      },
-      "purchasePeriod": null,
-      "shippingPeriod": {
-        "raw": "当選者のみにご案内いたします。",
-        "start": null,
-        "end": null,
-        "approximate": false,
-        "status": "UNCONFIRMED",
-        "notes": [
-          "当選者への案内のみ。発送日を推測しない"
-        ]
-      },
-      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
-      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
-      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
-      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
-      "receivingMethod": "DELIVERY",
-      "receivingLabel": "配送",
-      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
-      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
-      "stores": [],
-      "prices": [],
-      "conditions": [
-        "楽天会員登録(無料)"
-      ],
-      "handoverRestrictions": [],
-      "unknowns": [
-        "あなたの楽天会員としての応募資格・応募状況",
-        "当選メールの正確な送信時刻",
-        "商品発送の具体的な日付"
-      ],
-      "evidence": {
-        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
-        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
-        "shipping": "当選者のみにご案内いたします。",
-        "productTitle": "ポケモンカードゲーム MEGA 拡張パック ムニキスゼロ【30パック】"
-      },
-      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
-      "firstPublishedAt": null
-    },
-    {
       "id": "shibuya-tsutaya:2853",
       "sourceId": "shibuya-tsutaya",
       "title": "ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」抽選販売",
@@ -8300,6 +7810,496 @@
         "purchase": "商品受取り日程 2026年5月22日(金)~2026年5月24日(日) 2026年5月29日(金)~2026年5月31日(日) ※お受け取り時間は、10時~22時30分 ※おひとり様、1日程までのお申込みとなります。 お申込み 応募受付期間 2026年5月1日(金)10:00~2026年5月3日(日)23:59 申込みはこちら 当選発表"
       },
       "verification": "SHIBUYA TSUTAYA公式EVENT一覧と個別記事を通常HTTPで独立2回取得し、抽出値を照合"
+    },
+    {
+      "id": "rakutenbooks:title:5f71ed9314e62cde",
+      "sourceId": "rakutenbooks",
+      "title": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 10個セット",
+      "sourceName": "楽天ブックス",
+      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "fetchedAt": "2026-12-31T02:39:16.161Z",
+      "publishedDate": null,
+      "entryPeriod": {
+        "found": true,
+        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "start": {
+          "raw": "2026/1/23(金) 10:00",
+          "iso": "2026-01-23T10:00:00+09:00",
+          "date": "2026-01-23",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": {
+          "raw": "2026/1/26(月) 11:59",
+          "iso": "2026-01-26T11:59:00+09:00",
+          "date": "2026-01-26",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "月",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "deadlineOnly": false,
+        "status": "CONFIRMED",
+        "notes": []
+      },
+      "resultAnnouncement": {
+        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "start": {
+          "raw": "2026/2/6(金)",
+          "iso": null,
+          "date": "2026-02-06",
+          "timeUnconfirmed": true,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": null,
+        "deadlineOnly": false,
+        "single": true,
+        "approximate": true,
+        "status": "CONFIRMED",
+        "notes": [
+          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
+        ]
+      },
+      "purchasePeriod": null,
+      "shippingPeriod": {
+        "raw": "当選者のみにご案内いたします。",
+        "start": null,
+        "end": null,
+        "approximate": false,
+        "status": "UNCONFIRMED",
+        "notes": [
+          "当選者への案内のみ。発送日を推測しない"
+        ]
+      },
+      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
+      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
+      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
+      "receivingMethod": "DELIVERY",
+      "receivingLabel": "配送",
+      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
+      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
+      "stores": [],
+      "prices": [],
+      "conditions": [
+        "楽天会員登録(無料)"
+      ],
+      "handoverRestrictions": [],
+      "unknowns": [
+        "あなたの楽天会員としての応募資格・応募状況",
+        "当選メールの正確な送信時刻",
+        "商品発送の具体的な日付"
+      ],
+      "evidence": {
+        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "shipping": "当選者のみにご案内いたします。",
+        "productTitle": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 10個セット"
+      },
+      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
+      "firstPublishedAt": null
+    },
+    {
+      "id": "rakutenbooks:title:6bdd5960809a3b57",
+      "sourceId": "rakutenbooks",
+      "title": "ポケモンカードゲーム MEGA 拡張パック インフェルノX【30パック】",
+      "sourceName": "楽天ブックス",
+      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "fetchedAt": "2026-12-31T02:39:16.161Z",
+      "publishedDate": null,
+      "entryPeriod": {
+        "found": true,
+        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "start": {
+          "raw": "2026/1/23(金) 10:00",
+          "iso": "2026-01-23T10:00:00+09:00",
+          "date": "2026-01-23",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": {
+          "raw": "2026/1/26(月) 11:59",
+          "iso": "2026-01-26T11:59:00+09:00",
+          "date": "2026-01-26",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "月",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "deadlineOnly": false,
+        "status": "CONFIRMED",
+        "notes": []
+      },
+      "resultAnnouncement": {
+        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "start": {
+          "raw": "2026/2/6(金)",
+          "iso": null,
+          "date": "2026-02-06",
+          "timeUnconfirmed": true,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": null,
+        "deadlineOnly": false,
+        "single": true,
+        "approximate": true,
+        "status": "CONFIRMED",
+        "notes": [
+          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
+        ]
+      },
+      "purchasePeriod": null,
+      "shippingPeriod": {
+        "raw": "当選者のみにご案内いたします。",
+        "start": null,
+        "end": null,
+        "approximate": false,
+        "status": "UNCONFIRMED",
+        "notes": [
+          "当選者への案内のみ。発送日を推測しない"
+        ]
+      },
+      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
+      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
+      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
+      "receivingMethod": "DELIVERY",
+      "receivingLabel": "配送",
+      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
+      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
+      "stores": [],
+      "prices": [],
+      "conditions": [
+        "楽天会員登録(無料)"
+      ],
+      "handoverRestrictions": [],
+      "unknowns": [
+        "あなたの楽天会員としての応募資格・応募状況",
+        "当選メールの正確な送信時刻",
+        "商品発送の具体的な日付"
+      ],
+      "evidence": {
+        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "shipping": "当選者のみにご案内いたします。",
+        "productTitle": "ポケモンカードゲーム MEGA 拡張パック インフェルノX【30パック】"
+      },
+      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
+      "firstPublishedAt": null
+    },
+    {
+      "id": "rakutenbooks:title:add75e344a1811aa",
+      "sourceId": "rakutenbooks",
+      "title": "ポケモンカードゲーム MEGA スペシャルカードセット メガエルレイドex",
+      "sourceName": "楽天ブックス",
+      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "fetchedAt": "2026-12-31T02:39:16.161Z",
+      "publishedDate": null,
+      "entryPeriod": {
+        "found": true,
+        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "start": {
+          "raw": "2026/1/23(金) 10:00",
+          "iso": "2026-01-23T10:00:00+09:00",
+          "date": "2026-01-23",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": {
+          "raw": "2026/1/26(月) 11:59",
+          "iso": "2026-01-26T11:59:00+09:00",
+          "date": "2026-01-26",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "月",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "deadlineOnly": false,
+        "status": "CONFIRMED",
+        "notes": []
+      },
+      "resultAnnouncement": {
+        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "start": {
+          "raw": "2026/2/6(金)",
+          "iso": null,
+          "date": "2026-02-06",
+          "timeUnconfirmed": true,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": null,
+        "deadlineOnly": false,
+        "single": true,
+        "approximate": true,
+        "status": "CONFIRMED",
+        "notes": [
+          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
+        ]
+      },
+      "purchasePeriod": null,
+      "shippingPeriod": {
+        "raw": "当選者のみにご案内いたします。",
+        "start": null,
+        "end": null,
+        "approximate": false,
+        "status": "UNCONFIRMED",
+        "notes": [
+          "当選者への案内のみ。発送日を推測しない"
+        ]
+      },
+      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
+      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
+      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
+      "receivingMethod": "DELIVERY",
+      "receivingLabel": "配送",
+      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
+      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
+      "stores": [],
+      "prices": [],
+      "conditions": [
+        "楽天会員登録(無料)"
+      ],
+      "handoverRestrictions": [],
+      "unknowns": [
+        "あなたの楽天会員としての応募資格・応募状況",
+        "当選メールの正確な送信時刻",
+        "商品発送の具体的な日付"
+      ],
+      "evidence": {
+        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "shipping": "当選者のみにご案内いたします。",
+        "productTitle": "ポケモンカードゲーム MEGA スペシャルカードセット メガエルレイドex"
+      },
+      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
+      "firstPublishedAt": null
+    },
+    {
+      "id": "rakutenbooks:title:d5fb54605dab01f1",
+      "sourceId": "rakutenbooks",
+      "title": "ポケモンカードゲーム MEGA ハイクラスパック MEGAドリームex【10パック】",
+      "sourceName": "楽天ブックス",
+      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "fetchedAt": "2026-12-31T02:39:16.161Z",
+      "publishedDate": null,
+      "entryPeriod": {
+        "found": true,
+        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "start": {
+          "raw": "2026/1/23(金) 10:00",
+          "iso": "2026-01-23T10:00:00+09:00",
+          "date": "2026-01-23",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": {
+          "raw": "2026/1/26(月) 11:59",
+          "iso": "2026-01-26T11:59:00+09:00",
+          "date": "2026-01-26",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "月",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "deadlineOnly": false,
+        "status": "CONFIRMED",
+        "notes": []
+      },
+      "resultAnnouncement": {
+        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "start": {
+          "raw": "2026/2/6(金)",
+          "iso": null,
+          "date": "2026-02-06",
+          "timeUnconfirmed": true,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": null,
+        "deadlineOnly": false,
+        "single": true,
+        "approximate": true,
+        "status": "CONFIRMED",
+        "notes": [
+          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
+        ]
+      },
+      "purchasePeriod": null,
+      "shippingPeriod": {
+        "raw": "当選者のみにご案内いたします。",
+        "start": null,
+        "end": null,
+        "approximate": false,
+        "status": "UNCONFIRMED",
+        "notes": [
+          "当選者への案内のみ。発送日を推測しない"
+        ]
+      },
+      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
+      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
+      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
+      "receivingMethod": "DELIVERY",
+      "receivingLabel": "配送",
+      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
+      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
+      "stores": [],
+      "prices": [],
+      "conditions": [
+        "楽天会員登録(無料)"
+      ],
+      "handoverRestrictions": [],
+      "unknowns": [
+        "あなたの楽天会員としての応募資格・応募状況",
+        "当選メールの正確な送信時刻",
+        "商品発送の具体的な日付"
+      ],
+      "evidence": {
+        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "shipping": "当選者のみにご案内いたします。",
+        "productTitle": "ポケモンカードゲーム MEGA ハイクラスパック MEGAドリームex【10パック】"
+      },
+      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
+      "firstPublishedAt": null
+    },
+    {
+      "id": "rakutenbooks:title:ffb58507c878c43a",
+      "sourceId": "rakutenbooks",
+      "title": "ポケモンカードゲーム MEGA 拡張パック ムニキスゼロ【30パック】",
+      "sourceName": "楽天ブックス",
+      "sourceUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "fetchedAt": "2026-12-31T02:39:16.161Z",
+      "publishedDate": null,
+      "entryPeriod": {
+        "found": true,
+        "raw": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "start": {
+          "raw": "2026/1/23(金) 10:00",
+          "iso": "2026-01-23T10:00:00+09:00",
+          "date": "2026-01-23",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": {
+          "raw": "2026/1/26(月) 11:59",
+          "iso": "2026-01-26T11:59:00+09:00",
+          "date": "2026-01-26",
+          "timeUnconfirmed": false,
+          "inferredYear": false,
+          "weekday": "月",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "deadlineOnly": false,
+        "status": "CONFIRMED",
+        "notes": []
+      },
+      "resultAnnouncement": {
+        "raw": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "start": {
+          "raw": "2026/2/6(金)",
+          "iso": null,
+          "date": "2026-02-06",
+          "timeUnconfirmed": true,
+          "inferredYear": false,
+          "weekday": "金",
+          "weekdayMatches": true,
+          "notes": [],
+          "reason": null
+        },
+        "end": null,
+        "deadlineOnly": false,
+        "single": true,
+        "approximate": true,
+        "status": "CONFIRMED",
+        "notes": [
+          "公式抽選受付ページの当選連絡予定日を保持。時刻は補完しない"
+        ]
+      },
+      "purchasePeriod": null,
+      "shippingPeriod": {
+        "raw": "当選者のみにご案内いたします。",
+        "start": null,
+        "end": null,
+        "approximate": false,
+        "status": "UNCONFIRMED",
+        "notes": [
+          "当選者への案内のみ。発送日を推測しない"
+        ]
+      },
+      "applicationMethod": "楽天ブックス公式のポケモンカード抽選受付ページからエントリー",
+      "webApplicationUrl": "https://books.rakuten.co.jp/event/game/card/entry/",
+      "webApplicationLabel": "楽天ブックス公式 抽選受付ページ",
+      "applicationNote": "楽天会員で公式抽選受付ページからエントリー。ページ記載の注文履歴・住所等の応募条件を確認してください。",
+      "receivingMethod": "DELIVERY",
+      "receivingLabel": "配送",
+      "storeSelectionNote": "配送案件。コンビニ店頭受取・郵便局受取は利用不可",
+      "resultNote": "当選者のみにメールで案内。落選時は連絡なし。正確な送信時刻は未確認",
+      "stores": [],
+      "prices": [],
+      "conditions": [
+        "楽天会員登録(無料)"
+      ],
+      "handoverRestrictions": [],
+      "unknowns": [
+        "あなたの楽天会員としての応募資格・応募状況",
+        "当選メールの正確な送信時刻",
+        "商品発送の具体的な日付"
+      ],
+      "evidence": {
+        "entry": "抽選受付期間 2026/1/23(金) 10:00 ~ 2026/1/26(月) 11:59",
+        "result": "当選連絡予定日 当選連絡予定日:2026/2/6(金)頃 ※当選者のみにメールにてご案内いたします。 ※当落のお問い合わせにはお答えいたしません。",
+        "shipping": "当選者のみにご案内いたします。",
+        "productTitle": "ポケモンカードゲーム MEGA 拡張パック ムニキスゼロ【30パック】"
+      },
+      "verification": "楽天ブックス公式のポケモンカード抽選受付ページを通常HTTPで独立2回取得し、商品コード・抽選期間・当選連絡予定日を照合",
+      "firstPublishedAt": null
     }
   ],
   "sources": {
@@ -8509,21 +8509,21 @@
     },
     "rakutenbooks": {
       "name": "楽天ブックス",
-      "fetchedAt": "2026-12-30T02:41:31.193Z",
+      "fetchedAt": "2026-12-31T02:39:45.613Z",
       "coverage": "楽天ブックス公式の抽選受付ページと検索を毎回確認。発見候補を固定監視より優先し、商品詳細の抽選日程を照合。検索最大6ページ・詳細上限60件で、全商品の網羅ではありません",
       "verifiedCases": 5,
       "discovery": "OFFICIAL_ENTRY_AND_SEARCH",
       "discoverySummary": {
         "entryLinks": 0,
-        "searchLinks": 16,
+        "searchLinks": 103,
         "watchLinks": 64,
-        "total": 68,
+        "total": 84,
         "checked": 60,
         "searches": [
           {
             "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8",
-            "status": "FAILED",
-            "error": "HTTP 429"
+            "status": "SUCCESS",
+            "links": 16
           },
           {
             "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8&p=2",
@@ -8532,65 +8532,124 @@
           },
           {
             "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8&p=3",
-            "status": "FAILED",
-            "error": "HTTP 429"
+            "status": "SUCCESS",
+            "links": 16
           },
           {
             "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%83%8F%E3%83%89%E3%82%A6%E3%82%B7%E3%83%BC%E3%82%AB%E3%83%BC",
-            "status": "FAILED",
-            "error": "HTTP 429"
+            "status": "SUCCESS",
+            "links": 1
           },
           {
             "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%87%E3%83%83%E3%82%AD%E3%82%BB%E3%83%83%E3%83%88",
-            "status": "FAILED",
-            "error": "HTTP 429"
+            "status": "SUCCESS",
+            "links": 24
           },
           {
             "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88",
-            "status": "FAILED",
-            "error": "HTTP 429"
+            "status": "SUCCESS",
+            "links": 30
           }
         ],
         "warnings": [
-          "ENTRY_NO_PRODUCT_LINKS",
-          "SEARCH_FETCH_FAILED",
-          "SEARCH_FETCH_FAILED",
-          "SEARCH_FETCH_FAILED",
-          "SEARCH_FETCH_FAILED",
-          "SEARCH_FETCH_FAILED"
+          "ENTRY_NO_PRODUCT_LINKS"
         ],
         "skippedByLimit": [
           {
-            "id": "16720356",
-            "url": "https://books.rakuten.co.jp/rb/16720356/"
+            "id": "18595457",
+            "url": "https://books.rakuten.co.jp/rb/18595457/"
           },
           {
-            "id": "18864053",
-            "url": "https://books.rakuten.co.jp/rb/18864053/"
+            "id": "18595283",
+            "url": "https://books.rakuten.co.jp/rb/18595283/"
           },
           {
-            "id": "18864054",
-            "url": "https://books.rakuten.co.jp/rb/18864054/"
+            "id": "18537078",
+            "url": "https://books.rakuten.co.jp/rb/18537078/"
           },
           {
-            "id": "17823560",
-            "url": "https://books.rakuten.co.jp/rb/17823560/"
+            "id": "18537075",
+            "url": "https://books.rakuten.co.jp/rb/18537075/"
           },
           {
-            "id": "17705216",
-            "url": "https://books.rakuten.co.jp/rb/17705216/"
+            "id": "18343992",
+            "url": "https://books.rakuten.co.jp/rb/18343992/"
           },
           {
-            "id": "16878364",
-            "url": "https://books.rakuten.co.jp/rb/16878364/"
+            "id": "18548589",
+            "url": "https://books.rakuten.co.jp/rb/18548589/"
           },
           {
-            "id": "17083011",
-            "url": "https://books.rakuten.co.jp/rb/17083011/"
+            "id": "18182237",
+            "url": "https://books.rakuten.co.jp/rb/18182237/"
           },
           {
-            "id": "17307397",
-            "url": "https://books.rakuten.co.jp/rb/17307397/"
+            "id": "18182238",
+            "url": "https://books.rakuten.co.jp/rb/18182238/"
+          },
+          {
+            "id": "18669675",
+            "url": "https://books.rakuten.co.jp/rb/18669675/"
+          },
+          {
+            "id": "18771764",
+            "url": "https://books.rakuten.co.jp/rb/18771764/"
+          },
+          {
+            "id": "18450269",
+            "url": "https://books.rakuten.co.jp/rb/18450269/"
+          },
+          {
+            "id": "18537143",
+            "url": "https://books.rakuten.co.jp/rb/18537143/"
+          },
+          {
+            "id": "17970272",
+            "url": "https://books.rakuten.co.jp/rb/17970272/"
+          },
+          {
+            "id": "16138135",
+            "url": "https://books.rakuten.co.jp/rb/16138135/"
+          },
+          {
+            "id": "16137977",
+            "url": "https://books.rakuten.co.jp/rb/16137977/"
+          },
+          {
+            "id": "17008876",
+            "url": "https://books.rakuten.co.jp/rb/17008876/"
+          },
+          {
+            "id": "17958917",
+            "url": "https://books.rakuten.co.jp/rb/17958917/"
+          },
+          {
+            "id": "16138005",
+            "url": "https://books.rakuten.co.jp/rb/16138005/"
+          },
+          {
+            "id": "16137903",
+            "url": "https://books.rakuten.co.jp/rb/16137903/"
+          },
+          {
+            "id": "17393668",
+            "url": "https://books.rakuten.co.jp/rb/17393668/"
+          },
+          {
+            "id": "16137978",
+            "url": "https://books.rakuten.co.jp/rb/16137978/"
+          },
+          {
+            "id": "17393658",
+            "url": "https://books.rakuten.co.jp/rb/17393658/"
+          },
+          {
+            "id": "15924195",
+            "url": "https://books.rakuten.co.jp/rb/15924195/"
+          },
+          {
+            "id": "17393656",
+            "url": "https://books.rakuten.co.jp/rb/17393656/"
           }
         ],
         "notice": "検索リンクは候補のみ。新規公開件数ではありません。上限超過は未確認です。"
@@ -8621,11 +8680,11 @@
           }
         ]
       },
-      "checkedAt": "2026-12-30T02:41:31.193Z",
+      "checkedAt": "2026-12-31T02:39:45.613Z",
       "coverageStatus": "PARTIAL",
       "evidence": [
         {
-          "pid": 2454,
+          "pid": 2455,
           "requests": [
             {
               "url": "https://books.rakuten.co.jp/robots.txt",
@@ -8637,15 +8696,15 @@
             {
               "url": "https://books.rakuten.co.jp/event/game/card/entry/",
               "status": 200,
-              "bytes": 63696,
-              "sha256": "edd80737ec47b758525a9c59555f7bbfdb2602a3ce2882108810220abe65b2b6",
+              "bytes": 63697,
+              "sha256": "b8b597fe5f6e055d6886bfd31023b38c664b86cdc2d171805088f3d9d83e759f",
               "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8",
               "status": 200,
-              "bytes": 144488,
-              "sha256": "2e67eba0a4e5c12b3a971cfcc2abb62c057ee3cf7781fe7dc834a7dc848175cf",
+              "bytes": 144481,
+              "sha256": "5287ba68962b3c2a8557649e70c2b7afccea5d91ddc10c318f98e8f9b3a900ec",
               "contentType": "text/html;charset=UTF-8"
             },
             {
@@ -8672,16 +8731,16 @@
             {
               "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%87%E3%83%83%E3%82%AD%E3%82%BB%E3%83%83%E3%83%88",
               "status": 200,
-              "bytes": 157276,
-              "sha256": "009a22852deff4721c0247c76185705e33f34226fe0fe6b5ad6aff945cd4ed9b",
+              "bytes": 153607,
+              "sha256": "02d72cb6fc5229aaef261e6b929eb78efc07897997a6291ad788cafc8d055b78",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88",
-              "status": 200,
-              "bytes": 173564,
-              "sha256": "55473a9a26db7147384b57cf93f4fea5bb341692a35df966abe9109148dbef8d",
-              "contentType": "text/html;charset=UTF-8"
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/13284657/",
@@ -8691,35 +8750,35 @@
               "contentType": "text/html; charset=euc-jp"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/17222123/",
+              "url": "https://books.rakuten.co.jp/rb/17970273/",
               "status": 200,
-              "bytes": 84857,
-              "sha256": "f06224be4a9b7ef5d85fd2d6990f11cd0f3a74828161a3cd38a6593ec6f78072",
+              "bytes": 88224,
+              "sha256": "db14512537b59e2d74e04ad19c344624be82e42c84832567ece48d2b509ca5e1",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/16660918/",
               "status": 200,
-              "bytes": 84983,
-              "sha256": "13eaea77f299cf54abfddc2c1313083668885fe7c7a3015bf5447636ba143bc4",
+              "bytes": 85235,
+              "sha256": "700fa9b976be7b1bab737420f400e807168bb2d39916fe24a6c455f924f45672",
               "contentType": "text/html;charset=UTF-8"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/17426083/",
-              "status": 200,
-              "bytes": 82620,
-              "sha256": "10112e8c5c9293166742f766a32c46351d88739ddae60b01f05053c95ca728b8",
-              "contentType": "text/html;charset=UTF-8"
+              "url": "https://books.rakuten.co.jp/rb/17958918/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/15924197/",
-              "status": 200,
-              "bytes": 135472,
-              "sha256": "21abeb5a401e0c8095814bbb9abc6c47f744e85a82939375dceb461cc549346a",
-              "contentType": "text/html;charset=UTF-8"
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18664603/",
+              "url": "https://books.rakuten.co.jp/rb/16186608/",
               "status": 429,
               "bytes": 162,
               "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
@@ -8728,12 +8787,12 @@
             {
               "url": "https://books.rakuten.co.jp/rb/17753695/",
               "status": 200,
-              "bytes": 135749,
-              "sha256": "15f59c9964ff3bd18473d05f3b465632a5e4cf1d57d857e8606b4ddda8def1cc",
+              "bytes": 130283,
+              "sha256": "ff47a4abcba68458d2c079b18482d2ef367c245ed6913533ee81983a65a2037d",
               "contentType": "text/html;charset=UTF-8"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18664602/",
+              "url": "https://books.rakuten.co.jp/rb/17008877/",
               "status": 429,
               "bytes": 162,
               "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
@@ -8742,86 +8801,86 @@
             {
               "url": "https://books.rakuten.co.jp/rb/17962880/",
               "status": 200,
-              "bytes": 137552,
-              "sha256": "f4e4e6ff6357993e2755661b8b713e81b158d2a11d363b11554e4cd79e2344b7",
+              "bytes": 132086,
+              "sha256": "1283426e8e5138d320b41820f100fe74309ab4d38b3737ea75da5be123b2c51e",
               "contentType": "text/html;charset=UTF-8"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18596838/",
-              "status": 200,
-              "bytes": 92460,
-              "sha256": "0d4318d0e9bcc09e08f7dc2f9de30e5cbe3a18106469a5e6af1c5e9c4853b7be",
-              "contentType": "text/html;charset=UTF-8"
+              "url": "https://books.rakuten.co.jp/rb/15924194/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/16878354/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18595282/",
               "status": 200,
-              "bytes": 90439,
-              "sha256": "b9929ef56a22641866dafaeb0ff3b1c5992dc0edb0b3a6bfad82f8b92f69dbf9",
+              "bytes": 128178,
+              "sha256": "1cbdf0822fbb85f7f51453ed941b6635b87248536d2e3942b5aed36c6b3d3b3a",
               "contentType": "text/html;charset=UTF-8"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/16049795/",
+              "url": "https://books.rakuten.co.jp/rb/17847140/",
               "status": 429,
               "bytes": 162,
               "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
               "contentType": "text/html; charset=euc-jp"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18595457/",
+              "url": "https://books.rakuten.co.jp/rb/16049795/",
               "status": 200,
-              "bytes": 104744,
-              "sha256": "92c6b77e922476546f878d74248d3c38dca7af867ac56d6a876f80e5d60177e1",
+              "bytes": 133086,
+              "sha256": "4bfe73446eed3a6f7ab38743988783ba6c51a790d0c59cd3e609299b9228c942",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/15889203/",
+              "status": 200,
+              "bytes": 127458,
+              "sha256": "c58ca5df8defc4de2ab8df75fca5a0571b20dfa3308cd58f34abace338bed1d1",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/17083005/",
               "status": 200,
-              "bytes": 135784,
-              "sha256": "77a13e80c2335edd1352ac2e0e80d9fd1e798c66df6191362084251e8c99bcf0",
+              "bytes": 130318,
+              "sha256": "927c2b24c5ede096bdee8903b0fc624918000a75fc939431e37acbdbbb9816f2",
               "contentType": "text/html;charset=UTF-8"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18595283/",
+              "url": "https://books.rakuten.co.jp/rb/17393657/",
               "status": 200,
-              "bytes": 88549,
-              "sha256": "9757ade23bd38028d149c35ac50bde2ba1c14dfcfd4f2c0deba35d4953e2d626",
+              "bytes": 89476,
+              "sha256": "4e68b3faee5d311e62a4fd5fe5dde8ccf81b0480809cdc74bf29556d98982e50",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/17545724/",
               "status": 200,
-              "bytes": 89252,
-              "sha256": "4e48bd7a07402eac4e039d36b7684237b2c0d69d96660f786f1f0adbd1989ee1",
+              "bytes": 89504,
+              "sha256": "cac3c17ff528e8f4e8e6d18e905f8889ba6482c4d0327c2e69f54032de96843a",
               "contentType": "text/html;charset=UTF-8"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18537078/",
+              "url": "https://books.rakuten.co.jp/rb/18182245/",
               "status": 200,
-              "bytes": 90559,
-              "sha256": "cd984352fa5d3fcee6330cc5e179447c3db28ff842f420b8534c6ad3491e69d2",
+              "bytes": 86626,
+              "sha256": "4f09166778b82481ddddbe4288bb5be02e33651924ad8d540717970e6fd67bd9",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/16186604/",
-              "status": 200,
-              "bytes": 135045,
-              "sha256": "cf1e3b7e3c7b1a79ec96204cab61256e191a2aca7a0724d73de4c1b8e7845a2f",
-              "contentType": "text/html;charset=UTF-8"
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18537075/",
-              "status": 200,
-              "bytes": 89679,
-              "sha256": "4af04779306162187428d9b3469d28657b973335c23980ce193619ca039671d1",
-              "contentType": "text/html;charset=UTF-8"
+              "url": "https://books.rakuten.co.jp/rb/16383379/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/16660919/",
@@ -8831,659 +8890,31 @@
               "contentType": "text/html; charset=euc-jp"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18343992/",
+              "url": "https://books.rakuten.co.jp/rb/18460920/",
               "status": 200,
-              "bytes": 89413,
-              "sha256": "ba7115a0fc524642679684d932ef0fe9bb7a78d07f86dd9e1e5f183135f86867",
+              "bytes": 90561,
+              "sha256": "8a4e691710fdb893d0171959630da6b4b1971dc943f81baaa489e86debab971c",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/16660921/",
-              "status": 200,
-              "bytes": 134493,
-              "sha256": "71a59e4f8e10aa1c713ff641291ddb5bda0d8517f8508d8ad61d7d3d5ca1d6a9",
-              "contentType": "text/html;charset=UTF-8"
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18548589/",
+              "url": "https://books.rakuten.co.jp/rb/18084514/",
               "status": 200,
-              "bytes": 88957,
-              "sha256": "d2cc16bf707bae452edb3360fe41bf7cdd3abe6a5b4c5d527f9026f975889f0c",
+              "bytes": 86569,
+              "sha256": "270c02c46d2a03eed504e3b26b3842f7abd9a6688efe7fd53f3b2f62287e4f87",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/17426084/",
               "status": 200,
-              "bytes": 129235,
-              "sha256": "dd174a0da435445ee93840eb869d636e7e6041e4de7bc37cea5983b055081101",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18182237/",
-              "status": 200,
-              "bytes": 89402,
-              "sha256": "01652d3deba0a9caccb0d4545dfd76fb961f825df395d53605be8984be6ca245",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17053771/",
-              "status": 200,
-              "bytes": 133798,
-              "sha256": "78679470e6c4a61d5084a443b91818ea1d0dd7c1e8d2a9fef2322aa5785571d2",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18182238/",
-              "status": 200,
-              "bytes": 89945,
-              "sha256": "032d558c19415e6cf09e165ad524152263bdace31239c757132561ff87b56e93",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17962869/",
-              "status": 200,
-              "bytes": 130891,
-              "sha256": "f0231dd85311efc1f2a405ee6caf6420dc52bc61bbf2f04dd83b84385e025b74",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18669675/",
-              "status": 200,
-              "bytes": 97759,
-              "sha256": "9ed18f0cb60b37daa387fb78a651cf06cf55fc73dcaccd6f11309ea0089d0b7f",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17005455/",
-              "status": 200,
-              "bytes": 132529,
-              "sha256": "425b659658f5d3a27596d55f4c2cd9cab285a19c0117288945c67131ebbd2ce6",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18771764/",
-              "status": 200,
-              "bytes": 89765,
-              "sha256": "188864619c80b82772c62240b97bf137f5ab412096615da6d42c22dae0a49b8b",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17821635/",
-              "status": 200,
-              "bytes": 129630,
-              "sha256": "a6213f34739f7fbef94f641b092c494bbb6e31114967b8598e74e6d63778d63b",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18450269/",
-              "status": 200,
-              "bytes": 86537,
-              "sha256": "91cca4b75bca542a55ccf51e52a2d237f6fe210e46a88a005e9fbb24d22c0158",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16049789/",
-              "status": 200,
-              "bytes": 134423,
-              "sha256": "06b78c09c8d814aa25bffc7b793f14c98c9431b66b54ab95b986a81a2dbfb4ef",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18537143/",
-              "status": 200,
-              "bytes": 87087,
-              "sha256": "a976893e3dde188eef9cf55c4d69906a31aa666b272952a03020be1e4806057e",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393572/",
-              "status": 200,
-              "bytes": 85145,
-              "sha256": "6ab3992e20abc279aca14c8da28ca18759fa1c9e950245b9d78069b98ba9cb08",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17970272/",
-              "status": 200,
-              "bytes": 86002,
-              "sha256": "6cb909a391d4dfd0255ff39be66c7d9a97ebc64d42f2c3067b8d025e591a5d2b",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18182244/",
-              "status": 200,
-              "bytes": 85033,
-              "sha256": "5612a8d34b30356659819cbd2ba62b65c4c869a0fb09f3a6049c3a79a2f694c9",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16138135/",
-              "status": 200,
-              "bytes": 134885,
-              "sha256": "0c3801304def9255c207b6e324bbd132b3adfd1c27a0a6bd14ba9dea2d5a21ab",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16137977/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17008876/",
-              "status": 200,
-              "bytes": 134801,
-              "sha256": "c572e07cb20e65603b41b149bfddbfa0e0c42bffeced74c1855f1f9a07647165",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17958917/",
-              "status": 200,
-              "bytes": 135969,
-              "sha256": "56fdad6ab907649efa7db4d729643c0ff28d200d16b63db82bafb91575f23b78",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16138005/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16137903/",
-              "status": 200,
-              "bytes": 134900,
-              "sha256": "b8e218c3fd2e329c558bd008c815db9e2925c179ea0e9439edc9f873b2519f06",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393668/",
-              "status": 200,
-              "bytes": 85519,
-              "sha256": "4736017f291a55195ad3b7e7073c21f98d75973b9eec38cd3f79b6e634c9efd8",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16137978/",
-              "status": 200,
-              "bytes": 134859,
-              "sha256": "4147e21027003303ffe7dd777a6bfde838735ffc973f74fa8d42abc8d4611aec",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393658/",
-              "status": 200,
-              "bytes": 84433,
-              "sha256": "1b97b41c2bf8f2e665c8c75e63f07f7e2fb9c0d9e934ed5aead635f2e3e22900",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/15924195/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393656/",
-              "status": 200,
-              "bytes": 88236,
-              "sha256": "1e80b7771009dd4759a2b8b94ca3fa0daf00f1c73c9680b122c9742a4f1b354b",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17970273/",
-              "status": 200,
-              "bytes": 87972,
-              "sha256": "92a22abdafb7e7f862f58a3744f631e0188a1123b138a775a598fd4ef593c371",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17958918/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16186608/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17008877/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/15924194/",
-              "status": 200,
-              "bytes": 137429,
-              "sha256": "89642fef3875b57f4a2199b81ad66805e2b01b94c0529e84e37aae2483f4743a",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17847140/",
-              "status": 200,
-              "bytes": 139598,
-              "sha256": "8a6e8cee105542a7150ea78da60af6fb68600836e67f4e5f697ffc3cd836ed93",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/15889203/",
-              "status": 200,
-              "bytes": 132924,
-              "sha256": "aace4785c6a76eadcfab25b48506c6729b4bced0d86cca6d7c822415c6145513",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393657/",
-              "status": 200,
-              "bytes": 89224,
-              "sha256": "676b3e1a7b56d2ac28dbfff323ad498f1a82ca1acef1595cad388fec284f6973",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18182245/",
-              "status": 200,
-              "bytes": 86374,
-              "sha256": "a62c69d33b6b94d9ef967db44719f01e5c0634e291fd1f88e0a04d66a665645d",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16383379/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            }
-          ]
-        },
-        {
-          "pid": 2482,
-          "requests": [
-            {
-              "url": "https://books.rakuten.co.jp/robots.txt",
-              "status": 200,
-              "bytes": 627,
-              "sha256": "252780ae3c0da7016c83f1efbdb64d31436001d81eca2b6e4a909e435fa5e57f",
-              "contentType": "text/plain"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/event/game/card/entry/",
-              "status": 200,
-              "bytes": 63696,
-              "sha256": "edd80737ec47b758525a9c59555f7bbfdb2602a3ce2882108810220abe65b2b6",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8&p=2",
-              "status": 200,
-              "bytes": 144488,
-              "sha256": "3f4b55be96c890a288773529195e4b155eced860ad0fefab8a35044737015765",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8&p=3",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%83%8F%E3%83%89%E3%82%A6%E3%82%B7%E3%83%BC%E3%82%AB%E3%83%BC",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%87%E3%83%83%E3%82%AD%E3%82%BB%E3%83%83%E3%83%88",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/13284657/",
-              "status": 200,
-              "bytes": 133908,
-              "sha256": "c34e9bb674f65fd012f118c1471c7c36db1e7eb2f6685de8b23c46b331eb1e6c",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17222123/",
-              "status": 200,
-              "bytes": 84857,
-              "sha256": "f06224be4a9b7ef5d85fd2d6990f11cd0f3a74828161a3cd38a6593ec6f78072",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16660918/",
-              "status": 200,
-              "bytes": 84983,
-              "sha256": "13eaea77f299cf54abfddc2c1313083668885fe7c7a3015bf5447636ba143bc4",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17426083/",
-              "status": 200,
-              "bytes": 82620,
-              "sha256": "10112e8c5c9293166742f766a32c46351d88739ddae60b01f05053c95ca728b8",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/15924197/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18664603/",
-              "status": 200,
-              "bytes": 90127,
-              "sha256": "91b2235c63f03fd19a70fe551fca584ce7b9e6b97234de593af26ec65ad559ca",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17753695/",
-              "status": 200,
-              "bytes": 135749,
-              "sha256": "15f59c9964ff3bd18473d05f3b465632a5e4cf1d57d857e8606b4ddda8def1cc",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18664602/",
-              "status": 200,
-              "bytes": 87016,
-              "sha256": "0bf5253b118048507e047d9eaf997929acc025c257a47869dcd760b7ffd2e409",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18596838/",
-              "status": 200,
-              "bytes": 92460,
-              "sha256": "0d4318d0e9bcc09e08f7dc2f9de30e5cbe3a18106469a5e6af1c5e9c4853b7be",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18595282/",
-              "status": 200,
-              "bytes": 90439,
-              "sha256": "b9929ef56a22641866dafaeb0ff3b1c5992dc0edb0b3a6bfad82f8b92f69dbf9",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18595457/",
-              "status": 200,
-              "bytes": 104744,
-              "sha256": "92c6b77e922476546f878d74248d3c38dca7af867ac56d6a876f80e5d60177e1",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18595283/",
-              "status": 200,
-              "bytes": 88549,
-              "sha256": "9757ade23bd38028d149c35ac50bde2ba1c14dfcfd4f2c0deba35d4953e2d626",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18537078/",
-              "status": 200,
-              "bytes": 90559,
-              "sha256": "cd984352fa5d3fcee6330cc5e179447c3db28ff842f420b8534c6ad3491e69d2",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18537075/",
-              "status": 200,
-              "bytes": 89679,
-              "sha256": "4af04779306162187428d9b3469d28657b973335c23980ce193619ca039671d1",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18343992/",
-              "status": 200,
-              "bytes": 89413,
-              "sha256": "ba7115a0fc524642679684d932ef0fe9bb7a78d07f86dd9e1e5f183135f86867",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18548589/",
-              "status": 200,
-              "bytes": 88957,
-              "sha256": "d2cc16bf707bae452edb3360fe41bf7cdd3abe6a5b4c5d527f9026f975889f0c",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18182237/",
-              "status": 200,
-              "bytes": 89402,
-              "sha256": "01652d3deba0a9caccb0d4545dfd76fb961f825df395d53605be8984be6ca245",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18182238/",
-              "status": 200,
-              "bytes": 89945,
-              "sha256": "032d558c19415e6cf09e165ad524152263bdace31239c757132561ff87b56e93",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18669675/",
-              "status": 200,
-              "bytes": 97759,
-              "sha256": "9ed18f0cb60b37daa387fb78a651cf06cf55fc73dcaccd6f11309ea0089d0b7f",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18771764/",
-              "status": 200,
-              "bytes": 89765,
-              "sha256": "188864619c80b82772c62240b97bf137f5ab412096615da6d42c22dae0a49b8b",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18450269/",
-              "status": 200,
-              "bytes": 86537,
-              "sha256": "91cca4b75bca542a55ccf51e52a2d237f6fe210e46a88a005e9fbb24d22c0158",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18537143/",
-              "status": 200,
-              "bytes": 87087,
-              "sha256": "a976893e3dde188eef9cf55c4d69906a31aa666b272952a03020be1e4806057e",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17970272/",
-              "status": 200,
-              "bytes": 86002,
-              "sha256": "6cb909a391d4dfd0255ff39be66c7d9a97ebc64d42f2c3067b8d025e591a5d2b",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16138135/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16137977/",
-              "status": 200,
-              "bytes": 136262,
-              "sha256": "efd11c35d9dd3d8d3280b7ccf8f727d84c3995a8e18e0c4085530e04c6080265",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17008876/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17958917/",
-              "status": 200,
-              "bytes": 135969,
-              "sha256": "56fdad6ab907649efa7db4d729643c0ff28d200d16b63db82bafb91575f23b78",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16138005/",
-              "status": 200,
-              "bytes": 132957,
-              "sha256": "42f54c2f8efe5dce0bb4fb3dddbb4b2fda2f07174e1638ca8ea65b8fd02f0e7c",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16137903/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393668/",
-              "status": 200,
-              "bytes": 85519,
-              "sha256": "4736017f291a55195ad3b7e7073c21f98d75973b9eec38cd3f79b6e634c9efd8",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16137978/",
-              "status": 200,
-              "bytes": 134859,
-              "sha256": "4147e21027003303ffe7dd777a6bfde838735ffc973f74fa8d42abc8d4611aec",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393658/",
-              "status": 200,
-              "bytes": 84433,
-              "sha256": "1b97b41c2bf8f2e665c8c75e63f07f7e2fb9c0d9e934ed5aead635f2e3e22900",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/15924195/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393656/",
-              "status": 200,
-              "bytes": 88236,
-              "sha256": "1e80b7771009dd4759a2b8b94ca3fa0daf00f1c73c9680b122c9742a4f1b354b",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17970273/",
-              "status": 200,
-              "bytes": 87972,
-              "sha256": "92a22abdafb7e7f862f58a3744f631e0188a1123b138a775a598fd4ef593c371",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17958918/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16186608/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17008877/",
-              "status": 200,
-              "bytes": 136273,
-              "sha256": "0c9304d8ea703343153bbad0ae72bf2c1f14151178978a6d485a5e90d57a7116",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/15924194/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17847140/",
-              "status": 200,
-              "bytes": 139598,
-              "sha256": "8a6e8cee105542a7150ea78da60af6fb68600836e67f4e5f697ffc3cd836ed93",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/15889203/",
-              "status": 200,
-              "bytes": 132924,
-              "sha256": "aace4785c6a76eadcfab25b48506c6729b4bced0d86cca6d7c822415c6145513",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/17393657/",
-              "status": 200,
-              "bytes": 89224,
-              "sha256": "676b3e1a7b56d2ac28dbfff323ad498f1a82ca1acef1595cad388fec284f6973",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18182245/",
-              "status": 200,
-              "bytes": 86374,
-              "sha256": "a62c69d33b6b94d9ef967db44719f01e5c0634e291fd1f88e0a04d66a665645d",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/16383379/",
-              "status": 429,
-              "bytes": 162,
-              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
-              "contentType": "text/html; charset=euc-jp"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18460920/",
-              "status": 200,
-              "bytes": 90317,
-              "sha256": "9cc4e47a5aeb0682efca6c7e01fa6d453f09f604b7a829e0116b952df019c492",
-              "contentType": "text/html;charset=UTF-8"
-            },
-            {
-              "url": "https://books.rakuten.co.jp/rb/18084514/",
-              "status": 200,
-              "bytes": 86317,
-              "sha256": "6a0832ab25ed2546a3ba9a09feeb3da12016693540f4d0bb1d648150cc41d9aa",
+              "bytes": 123769,
+              "sha256": "70c73bde5ec316d46851b3d231be75d9db21aa3a93f22501631d21a16fb12533",
               "contentType": "text/html;charset=UTF-8"
             },
             {
@@ -9494,11 +8925,25 @@
               "contentType": "text/html; charset=euc-jp"
             },
             {
+              "url": "https://books.rakuten.co.jp/rb/17053771/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
               "url": "https://books.rakuten.co.jp/rb/18061661/",
               "status": 200,
-              "bytes": 88703,
-              "sha256": "93929410c6d13ce04687083f0497daf49688d622d53cdc78d69f54cfe256100c",
+              "bytes": 88955,
+              "sha256": "200d976a92ad38f21ffb209417cd6518e8ebcb648ca9bdda5fa63d358c7cad3d",
               "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17962869/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/17847144/",
@@ -9508,18 +8953,39 @@
               "contentType": "text/html; charset=euc-jp"
             },
             {
+              "url": "https://books.rakuten.co.jp/rb/17005455/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
               "url": "https://books.rakuten.co.jp/rb/18084513/",
               "status": 200,
-              "bytes": 90691,
-              "sha256": "3e034aa94b6c3c550d824b5cbdabd4fb71fcbe46eef9629c2a3db298c8d75f5c",
+              "bytes": 90943,
+              "sha256": "e9d332e8c49c276bddce4561043defd5d7872b26f829dcaa822fe4d320ed0a4d",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17821635/",
+              "status": 200,
+              "bytes": 124164,
+              "sha256": "62516b3dfe2b4e90c2776e501eca00c6cafd5f7444196f608e099b683d906584",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/17847142/",
-              "status": 200,
-              "bytes": 139170,
-              "sha256": "3cbe3bc4fbc90ff80164780e657a3469eb8a4605914546bfb1a53497e820c54c",
-              "contentType": "text/html;charset=UTF-8"
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16049789/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/15897236/",
@@ -9529,24 +8995,31 @@
               "contentType": "text/html; charset=euc-jp"
             },
             {
-              "url": "https://books.rakuten.co.jp/rb/18393016/",
+              "url": "https://books.rakuten.co.jp/rb/17393572/",
               "status": 200,
-              "bytes": 140413,
-              "sha256": "5e40dd59830ca4125af5733503b90a0897d6adc221a802617f94f81198a4554b",
+              "bytes": 85397,
+              "sha256": "dde5ae2217978e86ae69082a655314a920cf662ffa2fdfc3b79c5de776c311cc",
               "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18393016/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/16376774/",
               "status": 200,
-              "bytes": 132799,
-              "sha256": "15d79e64bc11abd48ac305b83f4e4864bac20f77f7c5c1345a3d757a422b348c",
+              "bytes": 127333,
+              "sha256": "e81068faf075eff17062db13ec2b07de1843751955d79d0ee6d3c2fbbec95240",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/18258292/",
               "status": 200,
-              "bytes": 141658,
-              "sha256": "ac60ba117e2b5462d91b71d15e02d0bcf8aae98f93d6c05e150c35cdbc19c681",
+              "bytes": 136192,
+              "sha256": "c7b2e9220dab2f76daccf02c06c4611955df76ad4bd45af8ac2a492986f5677c",
               "contentType": "text/html;charset=UTF-8"
             },
             {
@@ -9558,30 +9031,616 @@
             },
             {
               "url": "https://books.rakuten.co.jp/rb/17753694/",
-              "status": 200,
-              "bytes": 134554,
-              "sha256": "643323915b107d74bf848573bf7a779107f57632162b500194f9909d4e3468eb",
-              "contentType": "text/html;charset=UTF-8"
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/18595234/",
-              "status": 200,
-              "bytes": 142356,
-              "sha256": "0c687dee6f6d7b7c1c0802752b30a37b00fd0809ebb527045ec82a83fdba93f7",
-              "contentType": "text/html;charset=UTF-8"
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/17705217/",
               "status": 200,
-              "bytes": 89318,
-              "sha256": "a4a569e46a6347478a2428a299da70c74bfd79472e011cb30a54a28b1ab1098f",
+              "bytes": 89570,
+              "sha256": "049fc2bf96ed80787c0b1cb2baed432df27e6fb9a8afde0e83055339038bb303",
               "contentType": "text/html;charset=UTF-8"
             },
             {
               "url": "https://books.rakuten.co.jp/rb/16720355/",
               "status": 200,
-              "bytes": 133148,
-              "sha256": "a301b41327b886d5cc9a32a6819ae34bc180adb61c16f40507ff1da76b29f63d",
+              "bytes": 127682,
+              "sha256": "426f4aa3a7d89b45f2fa65ee25e3b8addb451fdd1ec232fad90a610ac5dd0a1e",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16720356/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18864053/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18864054/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17823560/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17705216/",
+              "status": 200,
+              "bytes": 88894,
+              "sha256": "660ea756de8215fcb8e4d83cf3b292a858f3fbffb2d5e62ffbeee1b70021e8fc",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16878364/",
+              "status": 200,
+              "bytes": 84068,
+              "sha256": "9fedc8bcd5623c0e2624f0adb03e4c573becfbf724eb5500dabaa553e47198cc",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17083011/",
+              "status": 200,
+              "bytes": 85856,
+              "sha256": "0c352642bfc10ede78ad25fafc9a9ddb422e83cf2ed51c744844b41845771a6d",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17307397/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17222123/",
+              "status": 200,
+              "bytes": 85109,
+              "sha256": "cfaf2056991727ebd246ffd22d991c1006e5a54d2f8c3ede807692b0de331fb7",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17426083/",
+              "status": 200,
+              "bytes": 82872,
+              "sha256": "769c2880c719b5da212d67e1b47225b1d1807fe9dbc2c61afad2752506c4f6d8",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18664603/",
+              "status": 200,
+              "bytes": 90371,
+              "sha256": "201a1dcbf43d3550c85b023d3c43e0a5e42e24d58b92331304310dbc915d8acb",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18664602/",
+              "status": 200,
+              "bytes": 87260,
+              "sha256": "fb837912adcb5e12435fadc3f14ac95a5fa8055762e845c447a678b1233263bb",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18596838/",
+              "status": 200,
+              "bytes": 92712,
+              "sha256": "370d4ac249b6e582a135ebbbcac926934abeaf4fb9040fd418586bbd3a2a117d",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18595282/",
+              "status": 200,
+              "bytes": 90680,
+              "sha256": "846b59d2b7a60a26816750cd4571f57392ff9a2b46c3510d9c9c3411021d1ad5",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18595457/",
+              "status": 200,
+              "bytes": 104988,
+              "sha256": "c38ba51d92f73839e07bd6e3b258f5b09cfc0dbc132a393e44dfaa74208b874c",
+              "contentType": "text/html;charset=UTF-8"
+            }
+          ]
+        },
+        {
+          "pid": 2552,
+          "requests": [
+            {
+              "url": "https://books.rakuten.co.jp/robots.txt",
+              "status": 200,
+              "bytes": 627,
+              "sha256": "252780ae3c0da7016c83f1efbdb64d31436001d81eca2b6e4a909e435fa5e57f",
+              "contentType": "text/plain"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/event/game/card/entry/",
+              "status": 200,
+              "bytes": 63697,
+              "sha256": "b8b597fe5f6e055d6886bfd31023b38c664b86cdc2d171805088f3d9d83e759f",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8",
+              "status": 200,
+              "bytes": 144481,
+              "sha256": "b8493d0f543f5408d0c191c98353d42965aa8fca6bd53bb8da53844086d7a3fe",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8&p=2",
+              "status": 200,
+              "bytes": 144481,
+              "sha256": "b7f199fb8cc0c46a4aa6a9647f9c019a9ae39d337799a272588b9e86798b389b",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0+%E6%8A%BD%E9%81%B8&p=3",
+              "status": 200,
+              "bytes": 144481,
+              "sha256": "2e0d7b203dcdda66bd24ac67a57f070323aa08c82c90b43360fe0413ae1146a6",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%83%8F%E3%83%89%E3%82%A6%E3%82%B7%E3%83%BC%E3%82%AB%E3%83%BC",
+              "status": 200,
+              "bytes": 76877,
+              "sha256": "ff7dd6b994627999582dcbff3cf406b2ec81a8fc27be629d591b543069d2fcc2",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%83%87%E3%83%83%E3%82%AD%E3%82%BB%E3%83%83%E3%83%88",
+              "status": 200,
+              "bytes": 153607,
+              "sha256": "24585aaf15e26aefda88c7f01429b4d782986eca402277a6af7520961304cc87",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/search?g=006&sitem=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89+%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC%E3%82%BB%E3%83%83%E3%83%88",
+              "status": 200,
+              "bytes": 173541,
+              "sha256": "be29f078b4474e39a79fccae7094ee18ebaf1b4de705f8e0a9813c2451d31e5d",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/13284657/",
+              "status": 200,
+              "bytes": 128442,
+              "sha256": "96d1d846f01afc92e94984434d6598e06a4f3e078586b52571e3603f97692524",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17970273/",
+              "status": 200,
+              "bytes": 88224,
+              "sha256": "db14512537b59e2d74e04ad19c344624be82e42c84832567ece48d2b509ca5e1",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16660918/",
+              "status": 200,
+              "bytes": 85235,
+              "sha256": "700fa9b976be7b1bab737420f400e807168bb2d39916fe24a6c455f924f45672",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17958918/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/15924197/",
+              "status": 200,
+              "bytes": 130006,
+              "sha256": "d3f0e796a4c4eca2efb9bd154eedb304a4962d9cc80106d3cc111d4b7609550b",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16186608/",
+              "status": 200,
+              "bytes": 127547,
+              "sha256": "682c1bf0a07aacb7f7c7f4ab552a890faa6bff204f103168a9a9c073e2daa9a4",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17753695/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17008877/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17962880/",
+              "status": 200,
+              "bytes": 132086,
+              "sha256": "1283426e8e5138d320b41820f100fe74309ab4d38b3737ea75da5be123b2c51e",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/15924194/",
+              "status": 200,
+              "bytes": 131963,
+              "sha256": "21e2eb55b0d807fdab272d40d5f2b537ef5e10d09733debc3f3c5c607bdd5828",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16878354/",
+              "status": 200,
+              "bytes": 128178,
+              "sha256": "1cbdf0822fbb85f7f51453ed941b6635b87248536d2e3942b5aed36c6b3d3b3a",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17847140/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16049795/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/15889203/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17083005/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17393657/",
+              "status": 200,
+              "bytes": 89476,
+              "sha256": "4e68b3faee5d311e62a4fd5fe5dde8ccf81b0480809cdc74bf29556d98982e50",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17545724/",
+              "status": 200,
+              "bytes": 89504,
+              "sha256": "cac3c17ff528e8f4e8e6d18e905f8889ba6482c4d0327c2e69f54032de96843a",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18182245/",
+              "status": 200,
+              "bytes": 86626,
+              "sha256": "4f09166778b82481ddddbe4288bb5be02e33651924ad8d540717970e6fd67bd9",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16186604/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16383379/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16660919/",
+              "status": 200,
+              "bytes": 127070,
+              "sha256": "de106fcba6b68869f048d8cf355ba4fa6ebbcbeea615f4e4e13f192ad1612336",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18460920/",
+              "status": 200,
+              "bytes": 90561,
+              "sha256": "8a4e691710fdb893d0171959630da6b4b1971dc943f81baaa489e86debab971c",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16660921/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18084514/",
+              "status": 200,
+              "bytes": 86569,
+              "sha256": "270c02c46d2a03eed504e3b26b3842f7abd9a6688efe7fd53f3b2f62287e4f87",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17426084/",
+              "status": 200,
+              "bytes": 123769,
+              "sha256": "70c73bde5ec316d46851b3d231be75d9db21aa3a93f22501631d21a16fb12533",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17847139/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17053771/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18061661/",
+              "status": 200,
+              "bytes": 88955,
+              "sha256": "200d976a92ad38f21ffb209417cd6518e8ebcb648ca9bdda5fa63d358c7cad3d",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17962869/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17847144/",
+              "status": 200,
+              "bytes": 134447,
+              "sha256": "46328764d24de0fdddaabaede40ee8b6f298b128bda2dda665b09feec6113130",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17005455/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18084513/",
+              "status": 200,
+              "bytes": 90943,
+              "sha256": "e9d332e8c49c276bddce4561043defd5d7872b26f829dcaa822fe4d320ed0a4d",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17821635/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17847142/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16049789/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/15897236/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17393572/",
+              "status": 200,
+              "bytes": 85397,
+              "sha256": "dde5ae2217978e86ae69082a655314a920cf662ffa2fdfc3b79c5de776c311cc",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18393016/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18182244/",
+              "status": 200,
+              "bytes": 85285,
+              "sha256": "eab3182f60d0e789a189c1f10df4d87a5c6ec1b89a7fe680c370f849d49fe3f7",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16376774/",
+              "status": 200,
+              "bytes": 127333,
+              "sha256": "e81068faf075eff17062db13ec2b07de1843751955d79d0ee6d3c2fbbec95240",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18258292/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/14297582/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17753694/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18595234/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17705217/",
+              "status": 200,
+              "bytes": 89570,
+              "sha256": "049fc2bf96ed80787c0b1cb2baed432df27e6fb9a8afde0e83055339038bb303",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16720355/",
+              "status": 200,
+              "bytes": 127682,
+              "sha256": "426f4aa3a7d89b45f2fa65ee25e3b8addb451fdd1ec232fad90a610ac5dd0a1e",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16720356/",
+              "status": 200,
+              "bytes": 127579,
+              "sha256": "bf45faf9522cc8ec418da71747eecfae1d4c1577eb5a19b501f52d35391869ae",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18864053/",
+              "status": 200,
+              "bytes": 133063,
+              "sha256": "6c0c4e3181896d7c0c0a2fdc24c85b373671b1ebf0bebf11d4b73169a8e07980",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18864054/",
+              "status": 200,
+              "bytes": 133472,
+              "sha256": "6a7fc7cdc49036eed3becc2e30eca76a2f7c1ede4750e50af26860ace0e790ad",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17823560/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17705216/",
+              "status": 200,
+              "bytes": 88894,
+              "sha256": "660ea756de8215fcb8e4d83cf3b292a858f3fbffb2d5e62ffbeee1b70021e8fc",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/16878364/",
+              "status": 200,
+              "bytes": 84068,
+              "sha256": "9fedc8bcd5623c0e2624f0adb03e4c573becfbf724eb5500dabaa553e47198cc",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17083011/",
+              "status": 200,
+              "bytes": 85856,
+              "sha256": "0c352642bfc10ede78ad25fafc9a9ddb422e83cf2ed51c744844b41845771a6d",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17307397/",
+              "status": 200,
+              "bytes": 133327,
+              "sha256": "ab15475dbff034f417463670bd2a4ad9755fb1a15a2ccfb7a381db0d3ecb94bf",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17222123/",
+              "status": 200,
+              "bytes": 85109,
+              "sha256": "cfaf2056991727ebd246ffd22d991c1006e5a54d2f8c3ede807692b0de331fb7",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/17426083/",
+              "status": 200,
+              "bytes": 82872,
+              "sha256": "769c2880c719b5da212d67e1b47225b1d1807fe9dbc2c61afad2752506c4f6d8",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18664603/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18664602/",
+              "status": 429,
+              "bytes": 162,
+              "sha256": "413d294fad14524bf94e764b33ff0f327682549408545171fcf9240189c154ae",
+              "contentType": "text/html; charset=euc-jp"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18596838/",
+              "status": 200,
+              "bytes": 92712,
+              "sha256": "370d4ac249b6e582a135ebbbcac926934abeaf4fb9040fd418586bbd3a2a117d",
+              "contentType": "text/html;charset=UTF-8"
+            },
+            {
+              "url": "https://books.rakuten.co.jp/rb/18595282/",
+              "status": 200,
+              "bytes": 90680,
+              "sha256": "846b59d2b7a60a26816750cd4571f57392ff9a2b46c3510d9c9c3411021d1ad5",
               "contentType": "text/html;charset=UTF-8"
             }
           ]
